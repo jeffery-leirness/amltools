@@ -10,3 +10,4 @@
 ^\.vscode/
 ^README\.Rmd$
 ^README-.*\.png$
+^AGENTS\.md$

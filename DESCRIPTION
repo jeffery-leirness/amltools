@@ -1,6 +1,6 @@
 Package: amltools
 Title: Automate Project Setup for Azure Machine Learning Studio
-Version: 0.3.4
+Version: 0.4.0
 Authors@R: 
     person(
       given = "Jeffery", 
@@ -9,8 +9,10 @@ Authors@R:
       role = c("aut", "cre"), 
       comment = c(ORCID = "0000-0003-3604-2790")
     )
-Description: Automate project setup tasks for the Azure Machine Learning Studio 
-    platform.
+Description: Automate project setup tasks for the Azure Machine Learning Studio
+    platform: mount Azure Blob Storage containers with 'blobfuse2', link mounted
+    directories to stable paths, and use Azure Blob Storage as a
+    content-addressable storage backend for 'targets' pipelines.
 License: file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
@@ -18,14 +20,16 @@ Imports:
     AzureAuth,
     AzureRMR,
     AzureStor,
-    dplyr,
+    cli,
     fs,
-    jsonlite,
     processx,
     purrr,
     stringr,
-    targets,
-    tibble
+    targets
+Suggests:
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
 URL: https://github.com/jeffery-leirness/amltools
 BugReports: https://github.com/jeffery-leirness/amltools/issues
 Config/roxygen2/version: 8.0.0
